@@ -3,7 +3,7 @@
   "abstract": "320f1869e2c2a6ddf5ea95f4a7b67af335fc84b75a4400a6bd4b292210da5b83",
   "article": "08a4d5651d8da0728d76eeb7fcc6ab14057ed41af8795a523ff261ae01710a3f",
   "lean": {
-    "lean/Kernel.lean": "b4641b9e3f14d680dccf20dac6b974d1c7a5357fc0919b7defdfb2ab7f8579dc",
+    "lean/Kernel.lean": "99d31d57638067d237bca72d02617e248ae0a230c0bef9d20de2b0c698cac3f1",
     "lean/Steps.lean": "61b4825358043bb58f79d5eb43f2c9995cd06abd425bdc6da036e43acb9966dd",
     "lean/Steps/ABC.lean": "7ae724bc8c2b58f40261c367324a12ee28efc66907348d613b4c56d258b33977",
     "lean/Steps/APEstimate.lean": "0d84b83378bafd6a69778c7ed3b78a40e9b5c79c1058c719bc8e7f805cfdb3b5",
