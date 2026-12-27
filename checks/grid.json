@@ -1,0 +1,273 @@
+{
+  "block": {
+    "blocks": 116504,
+    "prime_columns": 996584
+  },
+  "examples": [
+    {
+      "D_bits": 628,
+      "f": [
+        1,
+        3,
+        2
+      ],
+      "k": 2,
+      "max_prime": 101,
+      "multiplier": 1,
+      "n": 4,
+      "primes": 24,
+      "ratio_floor": 77620788119499120300021105626835787680,
+      "rows": 512,
+      "sha256": "ef6b2890e51681e3c2cc44d07dde4cd9244ab53aa2b5f199991852491771d6ce",
+      "x_bits": 1129
+    },
+    {
+      "D_bits": 1468,
+      "f": [
+        1,
+        3,
+        2
+      ],
+      "k": 3,
+      "max_prime": 163,
+      "multiplier": 1,
+      "n": 6,
+      "primes": 36,
+      "ratio_floor": 708,
+      "rows": 2048,
+      "sha256": "2a250472d10e3969fb47849bfe80e891389d4c0efdeec5264c02a1bf3946b2d4",
+      "x_bits": 4393
+    },
+    {
+      "D_bits": 3370,
+      "f": [
+        1,
+        3,
+        2
+      ],
+      "k": 5,
+      "max_prime": 233,
+      "multiplier": 1,
+      "n": 8,
+      "primes": 48,
+      "ratio_floor": 14704,
+      "rows": 8192,
+      "sha256": "a079de8f2091e84010dc9252d95aa84469d2e9067383f8ce76779a0c2ef9c10c",
+      "x_bits": 16835
+    },
+    {
+      "D_bits": 5307,
+      "f": [
+        1,
+        3,
+        2
+      ],
+      "k": 7,
+      "max_prime": 269,
+      "multiplier": 1,
+      "n": 9,
+      "primes": 54,
+      "ratio_floor": 16470,
+      "rows": 16384,
+      "sha256": "0896c5db5f42fb178c1f2bd4e950e3ee66ddcf6e4c0408aaa0aae749b9d924ef",
+      "x_bits": 37135
+    },
+    {
+      "D_bits": 7547,
+      "f": [
+        1,
+        3,
+        2
+      ],
+      "k": 9,
+      "max_prime": 293,
+      "multiplier": 1,
+      "n": 10,
+      "primes": 60,
+      "ratio_floor": 37409,
+      "rows": 32768,
+      "sha256": "1419007c4ed2da81ac05d7e6b864ae9fc92f06fd1743fd40c3b032983dc0ac6d",
+      "x_bits": 67901
+    },
+    {
+      "D_bits": 763,
+      "f": [
+        1,
+        2,
+        2
+      ],
+      "k": 2,
+      "max_prime": 241,
+      "multiplier": 1,
+      "n": 4,
+      "primes": 24,
+      "ratio_floor": 586,
+      "rows": 512,
+      "sha256": "44cde38cc460f3f0aa4a020ca86e593cf27d82cf0e407e64ac23120c35e1026f",
+      "x_bits": 1515
+    },
+    {
+      "D_bits": 1764,
+      "f": [
+        1,
+        2,
+        2
+      ],
+      "k": 3,
+      "max_prime": 389,
+      "multiplier": 1,
+      "n": 6,
+      "primes": 36,
+      "ratio_floor": 5346,
+      "rows": 2048,
+      "sha256": "37c8c52babc5f9889c93cb10b1b18663988788db36d5a1f07694e21239a8ba88",
+      "x_bits": 5277
+    },
+    {
+      "D_bits": 4013,
+      "f": [
+        1,
+        2,
+        2
+      ],
+      "k": 5,
+      "max_prime": 569,
+      "multiplier": 1,
+      "n": 8,
+      "primes": 48,
+      "ratio_floor": 13881,
+      "rows": 8192,
+      "sha256": "826bc0881a5a77b1df810330deb6fb3c0cb6575a87646535339c1ba7276960f6",
+      "x_bits": 20050
+    },
+    {
+      "D_bits": 6199,
+      "f": [
+        1,
+        2,
+        2
+      ],
+      "k": 7,
+      "max_prime": 617,
+      "multiplier": 1,
+      "n": 9,
+      "primes": 54,
+      "ratio_floor": 51144,
+      "rows": 16384,
+      "sha256": "7d4fffeeaf0152caedeb597c07fd380da88fbee162ea2d7276dffb34731de4e6",
+      "x_bits": 43371
+    },
+    {
+      "D_bits": 8921,
+      "f": [
+        1,
+        2,
+        2
+      ],
+      "k": 9,
+      "max_prime": 701,
+      "multiplier": 1,
+      "n": 10,
+      "primes": 60,
+      "ratio_floor": 28708,
+      "rows": 32768,
+      "sha256": "c3734bbecc8451f9e17d59e7539680f57c3a74022e557791a3b3fdb0d079db25",
+      "x_bits": 80267
+    },
+    {
+      "D_bits": 1434,
+      "f": [
+        1,
+        432,
+        46656,
+        1679616
+      ],
+      "k": 2,
+      "max_prime": 997,
+      "multiplier": 1,
+      "n": 4,
+      "primes": 24,
+      "ratio_floor": 472,
+      "rows": 512,
+      "sha256": "ef8f982e61981b1f31c3bf9f4e2aef9776918cff2c53dd198b8da6575c42ceea",
+      "x_bits": 2858
+    },
+    {
+      "D_bits": 3284,
+      "f": [
+        1,
+        432,
+        46656,
+        1679616
+      ],
+      "k": 3,
+      "max_prime": 1627,
+      "multiplier": 1,
+      "n": 6,
+      "primes": 36,
+      "ratio_floor": 1121,
+      "rows": 2048,
+      "sha256": "1ea93e3b4d234b62f7386d8d8545e13555ca58b71443169e04f4bf17ac3a01ad",
+      "x_bits": 9841
+    },
+    {
+      "D_bits": 7320,
+      "f": [
+        1,
+        432,
+        46656,
+        1679616
+      ],
+      "k": 5,
+      "max_prime": 2089,
+      "multiplier": 1,
+      "n": 8,
+      "primes": 48,
+      "ratio_floor": 42620,
+      "rows": 8192,
+      "sha256": "ce45031998a5aec1338349cef3ba1e8faf911c9f0af28e1a02987e4123f2047e",
+      "x_bits": 36584
+    },
+    {
+      "D_bits": 11522,
+      "f": [
+        1,
+        432,
+        46656,
+        1679616
+      ],
+      "k": 7,
+      "max_prime": 2281,
+      "multiplier": 1,
+      "n": 9,
+      "primes": 54,
+      "ratio_floor": 5986,
+      "rows": 16384,
+      "sha256": "6eba84ae363cacc39e1121f440b75e11ae6c5753a3f3cf353cc59212f20df169",
+      "x_bits": 80637
+    },
+    {
+      "D_bits": 16550,
+      "f": [
+        1,
+        432,
+        46656,
+        1679616
+      ],
+      "k": 9,
+      "max_prime": 2689,
+      "multiplier": 1,
+      "n": 10,
+      "primes": 60,
+      "ratio_floor": 11139,
+      "rows": 32768,
+      "sha256": "810c1962bb9612d33556eadc1d4597dc7cc6255846fe7123973e4f65e454e760",
+      "x_bits": 148930
+    }
+  ],
+  "geometry": {
+    "covers": 3877,
+    "moment_bounds": 8960,
+    "visit_tests": 314720
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "changes": [
+    {
+      "following": 1033,
+      "m": 1025,
+      "minimum_count": 6,
+      "new_count": 8,
+      "next": 1031
+    },
+    {
+      "following": 16417,
+      "m": 16383,
+      "minimum_count": 28,
+      "new_count": 34,
+      "next": 16411
+    },
+    {
+      "following": 16417,
+      "m": 16384,
+      "minimum_count": 27,
+      "new_count": 33,
+      "next": 16411
+    }
+  ],
+  "inequalities": {
+    "affine_margins_at_left_endpoint": {
+      "first_cut": "25",
+      "large_squares": "1152921504606846916",
+      "last_cut": "30231/11",
+      "second_cut": "88503",
+      "window": "3"
+    },
+    "binary_and_ternary_residues": 96,
+    "binomial_covers": 512
+  },
+  "large_squares": {
+    "large_cofactor_repeats": 123,
+    "large_root_representations": 30136,
+    "primitive_samples": 127937,
+    "samples_with_multiple_slots": 4399
+  },
+  "middle": {
+    "divisibility_tests": 17895,
+    "integer_indices": 13165,
+    "intervals": 34,
+    "reserve_tests": 130,
+    "upper_endpoints": [
+      26,
+      28,
+      30,
+      32,
+      36,
+      40,
+      43,
+      46,
+      52,
+      60,
+      70,
+      78,
+      91,
+      106,
+      130,
+      162,
+      196,
+      241,
+      310,
+      396,
+      502,
+      642,
+      828,
+      1068,
+      1422,
+      1870,
+      2458,
+      3258,
+      4296,
+      5710,
+      7590,
+      10102,
+      13498,
+      16383
+    ]
+  },
+  "products": 19725,
+  "short": {
+    "columns": [
+      "m",
+      "normal",
+      "other_primitive"
+    ],
+    "counts": [
+      [
+        4,
+        4,
+        22
+      ],
+      [
+        5,
+        5,
+        44
+      ],
+      [
+        6,
+        6,
+        72
+      ],
+      [
+        7,
+        7,
+        117
+      ],
+      [
+        8,
+        8,
+        170
+      ],
+      [
+        9,
+        9,
+        242
+      ],
+      [
+        10,
+        10,
+        326
+      ],
+      [
+        11,
+        11,
+        437
+      ],
+      [
+        12,
+        12,
+        560
+      ],
+      [
+        13,
+        13,
+        715
+      ],
+      [
+        14,
+        14,
+        884
+      ],
+      [
+        15,
+        15,
+        1085
+      ],
+      [
+        16,
+        16,
+        1309
+      ],
+      [
+        17,
+        17,
+        1574
+      ],
+      [
+        18,
+        18,
+        1857
+      ],
+      [
+        19,
+        19,
+        2189
+      ],
+      [
+        20,
+        20,
+        2539
+      ],
+      [
+        21,
+        21,
+        2938
+      ],
+      [
+        22,
+        22,
+        3366
+      ],
+      [
+        23,
+        23,
+        3852
+      ],
+      [
+        24,
+        24,
+        4357
+      ]
+    ],
+    "other_primitive_total": 28655,
+    "smallest_test_ratio": "7/6",
+    "witness_m_a_b": [
+      4,
+      6,
+      1
+    ]
+  },
+  "spectrum": {
+    "examples": [
+      {
+        "length": 4,
+        "starts_through_6000": [
+          36
+        ],
+        "step": 36
+      },
+      {
+        "length": 5,
+        "starts_through_6000": [
+          900,
+          1800
+        ],
+        "step": 900
+      },
+      {
+        "length": 6,
+        "starts_through_6000": [
+          900
+        ],
+        "step": 900
+      }
+    ],
+    "lengths": [
+      4,
+      25
+    ],
+    "orders": [
+      2,
+      3,
+      4
+    ],
+    "runs_found": 6,
+    "runs_within_quadratic_cap": 6,
+    "start_limit": 6000,
+    "step_limit": 8000,
+    "tuples_in_window": 2948088000
+  },
+  "symbolic": {
+    "coefficients_per_column": 513,
+    "first_coefficient_difference": 362880,
+    "first_unequal_index": 10,
+    "positive_tail_coefficients": 503,
+    "right_minus_left_at_1_bit_length": 1290
+  }
+}

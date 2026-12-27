@@ -1,0 +1,8 @@
+{
+  "exponent": 6001162,
+  "first_bits": 680915184,
+  "first_mod_1000000007": 61565263,
+  "first_sha256_unsigned_big_endian": "c9f629542156085a506812a7a262482a2893fce932afa594dd9a215147dcea58",
+  "real_bits": 56742932,
+  "two_exact_divisions": true
+}

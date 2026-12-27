@@ -1,0 +1,44 @@
+{
+  "boundary": {
+    "boundary_integrals": 5,
+    "step_transforms": 4,
+    "tent_coefficients": 7
+  },
+  "kernel": {
+    "dilations": 48,
+    "gamma_vs_mixture": 12
+  },
+  "packets": [
+    {
+      "N": 36,
+      "distinct_targets": 18,
+      "far_pairs": 552,
+      "near_pairs": 744,
+      "observations": 36,
+      "split_bounds": 7,
+      "unit_integrals": 4
+    },
+    {
+      "N": 48,
+      "distinct_targets": 11,
+      "far_pairs": 552,
+      "near_pairs": 1752,
+      "observations": 48,
+      "split_bounds": 7,
+      "unit_integrals": 4
+    }
+  ],
+  "precision_bits": 320,
+  "sampling": {
+    "block_choices": 273,
+    "changes": 6606,
+    "integer_widths": 384,
+    "large_ratio": 8670,
+    "max_length": 160,
+    "minima": 1459,
+    "negative": 1459,
+    "small_ratio": 84,
+    "starts": 8535395,
+    "upper_comparisons": 84
+  }
+}

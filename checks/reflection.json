@@ -1,0 +1,110 @@
+{
+  "degrees": {
+    "A": 105362027779926000,
+    "B": 63217216667955600,
+    "all_moduli": "679/913",
+    "d": 273001940800,
+    "divisor": 72413764797200,
+    "h": 43375845113522800,
+    "height": "913/234",
+    "least": "913/679",
+    "length": "234/913",
+    "prime_base": "94/1755",
+    "return": "679/1826"
+  },
+  "determinants": [
+    {
+      "h": 3,
+      "modulus": 24,
+      "origin": 6,
+      "r": 2,
+      "raw_bits": 162,
+      "rows": 8,
+      "s": 1,
+      "scaled_bits": 164
+    },
+    {
+      "h": 30,
+      "modulus": 24,
+      "origin": 3,
+      "r": 0,
+      "raw_bits": 1310,
+      "rows": 25,
+      "s": 4,
+      "scaled_bits": 1267
+    },
+    {
+      "h": 154,
+      "modulus": 24,
+      "origin": 5,
+      "r": 3,
+      "raw_bits": 5930,
+      "rows": 70,
+      "s": 6,
+      "scaled_bits": 5939
+    },
+    {
+      "h": 420,
+      "modulus": 24,
+      "origin": 14,
+      "r": 6,
+      "raw_bits": 15810,
+      "rows": 135,
+      "s": 8,
+      "scaled_bits": 17082
+    },
+    {
+      "h": 1045,
+      "modulus": 24,
+      "origin": 24,
+      "r": 12,
+      "raw_bits": 40961,
+      "rows": 253,
+      "s": 10,
+      "scaled_bits": 45752
+    }
+  ],
+  "lines": {
+    "decreasing": 535,
+    "horizontal": 295,
+    "increasing": 1082,
+    "nontrivial_bins": 1545,
+    "nonunit": 1617,
+    "points": 6320
+  },
+  "triangular": {
+    "expansions": 2900,
+    "off_diagonal_terms": 72450
+  },
+  "volumes": {
+    "high": {
+      "slack_in_powers_of_N": {
+        "coarse": "238376/117",
+        "double_ball": "5272609/351",
+        "fine": "97/13",
+        "interpolation": "575905/117",
+        "line": "573565/117",
+        "origin": "15026543/351",
+        "scale": "4698244/1755",
+        "sixth": "808000/117"
+      },
+      "vertices": 18
+    },
+    "line": {
+      "slack_in_powers_of_N": {
+        "cell": "49989",
+        "curvature": "575905/117",
+        "flatness": "27",
+        "slack": "521500/117"
+      },
+      "vertices": 12
+    },
+    "small": {
+      "slack_in_powers_of_N": {
+        "fourth": "16758740/351",
+        "scale": "572980/117"
+      },
+      "vertices": 12
+    }
+  }
+}

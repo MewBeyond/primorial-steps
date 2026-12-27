@@ -1,0 +1,119 @@
+{
+  "additional_shapes": 56,
+  "large": {
+    "T": -2371,
+    "U": 378,
+    "V": 4603,
+    "a": 5,
+    "b": 72,
+    "det_bits": 39515,
+    "mixed_hex_sha256": "4d501a4eb1e39209e82261769161645b4c2afd56238a75bd91976c731f87311e",
+    "quotient_hex_sha256": "23a10249c673638a52050f488ec5a31ab99c9a1037a0ee62fde181418c50c2e6",
+    "raw_hex_sha256": "4d501a4eb1e39209e82261769161645b4c2afd56238a75bd91976c731f87311e",
+    "row_count": 253,
+    "translated_radius": 6936,
+    "x": 11
+  },
+  "powers": {
+    "coarse": [
+      8190,
+      8190,
+      0,
+      40980,
+      -2850,
+      4050
+    ],
+    "diameter": [
+      10,
+      10,
+      0,
+      50,
+      -2,
+      0
+    ],
+    "eta": "3/2200048",
+    "fine": [
+      630,
+      -720,
+      0,
+      3180,
+      -120,
+      180
+    ],
+    "representative": "550012/400009",
+    "return_exponent": "400009/1100024",
+    "step_exponent": "400009/150003",
+    "theta": "400009/550012",
+    "variables": [
+      "P",
+      "Q",
+      "m",
+      "N",
+      "b",
+      "V"
+    ]
+  },
+  "rank": {
+    "first_dependent_column": 29,
+    "multiplicity": 3,
+    "rows": 120
+  },
+  "shape": {
+    "columns": 253,
+    "degrees_u_t_divisibility": [
+      3003,
+      1485,
+      1045
+    ],
+    "expanded_terms": 8998,
+    "modified": 220,
+    "translated_raw": [
+      1045,
+      440
+    ]
+  },
+  "singular": [
+    {
+      "det_hex_sha256": "07a4c453cd9953e95c0a109a0a03c71b4969f89e08856ed0343c2bb8de705643",
+      "prime": 13,
+      "valuation": 27
+    },
+    {
+      "det_hex_sha256": "a5df95c670275e1faa148970679900a6528f8364ee29deab24cc4622f0a17fb0",
+      "prime": 17,
+      "valuation": 27
+    },
+    {
+      "det_hex_sha256": "ac4fee78605e660c8f41d6bb4ae49ef9893db5adfdb35e3f0d7dedb5cbf044c8",
+      "prime": 29,
+      "valuation": 27
+    },
+    {
+      "det_hex_sha256": "32e49bdf4c02f6d3771688526a07a3e33aff3553a1f29692b237c03bcd06ff93",
+      "prime": 47,
+      "valuation": 27
+    }
+  ],
+  "smooth": [
+    {
+      "det_hex_sha256": "1f38e94a406b9048342e2cd01485b9ff22b5beb3192cec411e2a886dd225258a",
+      "prime": 13,
+      "valuation": 45
+    },
+    {
+      "det_hex_sha256": "5b2d04b2c74629ef73807864042b810c08d9d9b5db5bbb69487ec3199f1dba05",
+      "prime": 17,
+      "valuation": 45
+    },
+    {
+      "det_hex_sha256": "01d5286a6abc14b670c4bad7f2c661747e277c0274e6a406e67b5081bc7af32b",
+      "prime": 29,
+      "valuation": 45
+    },
+    {
+      "det_hex_sha256": "9cbd4dd9c9e3aeef948b7603884ca0164cbf1180c7798eaca8c4a01614c08bd1",
+      "prime": 47,
+      "valuation": 45
+    }
+  ]
+}

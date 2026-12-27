@@ -1,0 +1,277 @@
+{
+  "coarse": {
+    "degrees_d_U_W_H_and_optional_J": {
+      "(118, 102)": [
+        22763,
+        2686034,
+        1343017,
+        978809,
+        443003
+      ],
+      "(2108, 2664)": [
+        12720045,
+        33504598530,
+        20097671100,
+        13788528780
+      ],
+      "(28, 24)": [
+        1325,
+        37050,
+        18500,
+        13300
+      ]
+    },
+    "exact_skew_dets": 5,
+    "one_step": 132
+  },
+  "combined": {
+    "combined_0": {
+      "slack_in_powers_of_N": {
+        "coarse": "40182895/19",
+        "linear": "1148705/33",
+        "quadratic": "24497/19",
+        "rounding": "49810/19",
+        "six": "10727/19",
+        "tangent": "1503962/33",
+        "windows": "859886/19"
+      },
+      "vertices": 24
+    },
+    "combined_1": {
+      "slack_in_powers_of_N": {
+        "coarse": "445699",
+        "linear": "10765",
+        "quadratic": "63169/33",
+        "rounding": "189620/33",
+        "six": "3667/5",
+        "tangent": "20798",
+        "windows": "1503797/33"
+      },
+      "vertices": 24
+    },
+    "direct_0": {
+      "slack_in_powers_of_N": {
+        "linear": "44985",
+        "quadratic": "39965",
+        "six": "29933",
+        "tangent": "50000",
+        "unlifted": "39980",
+        "windows": "49995"
+      },
+      "vertices": 8
+    },
+    "direct_1": {
+      "slack_in_powers_of_N": {
+        "linear": "29925",
+        "quadratic": "29925",
+        "six": "733",
+        "tangent": "10780",
+        "unlifted": "19900",
+        "windows": "49995"
+      },
+      "vertices": 15
+    },
+    "grouped": {
+      "slack_in_powers_of_N": {
+        "curve": "1951/2",
+        "errors": "1969/2",
+        "length": "80385/2"
+      },
+      "vertices": 10
+    },
+    "line": {
+      "slack_in_powers_of_N": {
+        "curve": "10789",
+        "errors": "15"
+      },
+      "vertices": 12
+    },
+    "peak_0": {
+      "slack_in_powers_of_N": {
+        "coarse": "13865",
+        "eight": "13547/5",
+        "separation": "17580",
+        "vertical": "800",
+        "windows": "43995"
+      },
+      "vertices": 18
+    }
+  },
+  "minors": {
+    "6": {
+      "crossing_vp": [
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "graph_tests": 48,
+      "smooth_vp": [
+        15,
+        15,
+        15,
+        15,
+        15
+      ]
+    },
+    "8": {
+      "crossing_vp": [
+        18,
+        18,
+        18,
+        18,
+        18
+      ],
+      "graph_tests": 48,
+      "smooth_vp": [
+        28,
+        28,
+        28,
+        28,
+        28
+      ]
+    }
+  },
+  "quadratic": {
+    "examples": {
+      "equal": {
+        "K": 2,
+        "b": 2,
+        "c": -3,
+        "d": 3,
+        "h": -2,
+        "points": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            -7
+          ],
+          [
+            4,
+            -23
+          ]
+        ]
+      },
+      "larger": {
+        "K": 16,
+        "b": 2,
+        "c": 1,
+        "d": 8,
+        "h": -2,
+        "points": [
+          [
+            0,
+            1
+          ],
+          [
+            4,
+            -5
+          ],
+          [
+            8,
+            -7
+          ]
+        ]
+      },
+      "smaller": {
+        "K": 2,
+        "b": 7,
+        "c": 7,
+        "d": 2,
+        "h": 1,
+        "points": [
+          [
+            0,
+            1
+          ],
+          [
+            8,
+            233
+          ],
+          [
+            10,
+            361
+          ]
+        ]
+      }
+    },
+    "largest": 4,
+    "local_counts": 2404,
+    "points": 50253,
+    "triples": 275299
+  },
+  "scales": {
+    "bins": 192,
+    "error_exponent": "1/780016",
+    "height": "19/5",
+    "least": "195004/145003",
+    "length": "5/19",
+    "modulus": "145003/195004",
+    "return": "145003/390008",
+    "step": "145003/50001"
+  },
+  "standard": {
+    "direct_0": {
+      "slack_in_powers_of_N": {
+        "separation": "99940/3",
+        "six": "49799/3",
+        "tangent": "50000",
+        "windows": "49995"
+      },
+      "vertices": 8
+    },
+    "direct_1": {
+      "slack_in_powers_of_N": {
+        "separation": "460",
+        "six": "799/3",
+        "tangent": "16980",
+        "windows": "49995"
+      },
+      "vertices": 14
+    },
+    "high_0": {
+      "slack_in_powers_of_N": {
+        "coarse": "940666",
+        "separation": "17425/3",
+        "ten": "26798/5",
+        "vertical": "1000/3",
+        "windows": "44995"
+      },
+      "vertices": 18
+    },
+    "initial": {
+      "slack_in_powers_of_N": {
+        "coarse": "4696861/1450",
+        "eight": "5789/580",
+        "prime_scale": "1549419/580",
+        "separation": "549699/10",
+        "windows": "124184021/2900"
+      },
+      "vertices": 9
+    },
+    "middle_0": {
+      "slack_in_powers_of_N": {
+        "coarse": "3839927/6",
+        "separation": "22480",
+        "six": "49802/3",
+        "tangent": "133747/3",
+        "windows": "133732/3"
+      },
+      "vertices": 18
+    },
+    "middle_1": {
+      "slack_in_powers_of_N": {
+        "coarse": "899977/3",
+        "separation": "1940/3",
+        "six": "811/3",
+        "tangent": "100994/3",
+        "windows": "133732/3"
+      },
+      "vertices": 24
+    }
+  }
+}
